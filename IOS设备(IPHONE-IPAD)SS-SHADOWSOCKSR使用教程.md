@@ -1,0 +1,27 @@
+前言：需要非大陆区苹果账号才可以下载shadowrocket或者其他如Potatso Lite代理工具
+
+## 第一步，下载SHADOWROCKET或者其他如POTATSO LITE代理工具软件
+
+Shadowrocket（小火箭）在iOS国区里已经下架了，需要登录非国区ID才能下载，非常的麻烦而且有些小白也会登录iCloud的，挺危险的，所以推荐在线安装一步到位 Shadowrocket在线安装，手机苹果游览器打开：https://ios.shadowrocket.org
+
+下载【shadowsocks-iphone/ipad】软件 [苹果美区账户登录商店下载安装](https://ios.shadowrocket.org/)
+
+当然你也可以登陆非大陆区账号单独购买下载，以下是苹果商店链接（需非大陆苹果账号）
+
+1、Shadowrocket小火箭付费，推荐https://ios.shadowrocket.org  在线免费安装 [苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/shadowrocket/id932747118?mt=8)
+
+2、Potatso Lite(免费，带广告)[苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/potatso-lite/id1239860606?mt=8)
+
+## 第二步，打开程序，进行配置节点信息
+
+打开 shadowrocket 软件，点击左上角的扫码，扫描中服务器节点的二维码
+
+![](https://github.com/ss-ssr/help/blob/master/i1.png)
+
+## 需要再次说明的是
+
+由于 shadowrocket 不在部分国家如中国等商店上架，因此需要使用美国/香港等appstore账号才可下载
+
+如果你没有账号，点击查看免费APPLE ID账号分享 (https://freeid.xyz/) ，此账号已购买shadowrocket等付费软件
+
+完成，可打开游览器访问google.com网站进行测试
