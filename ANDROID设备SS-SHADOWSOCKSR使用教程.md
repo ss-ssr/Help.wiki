@@ -2,9 +2,22 @@
 
 ## 第一步，下载用于ANDROID设备的SHADOWSOCKS-ANDROID软件
 
-点击此处手机直接下载软件安装
+点击此处手机直接下载软件安装（多个版本下载任意一个）
 
 1、下载【shadowsocks-android】软件 [安卓点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-android.apk)
+
+2、 [Google play 商店 for Android & Chrome OS ](https://play.google.com/store/apps/details?id=com.github.shadowsocks)
+
+3、[Google play 商店 for Android TV ](https://play.google.com/store/apps/details?id=com.github.shadowsocks.tv)
+
+4、[shadowsocks--universal-4.7.0.apk
+](https://github.com/shadowsocks/shadowsocks-android/releases/download/v4.7.0/shadowsocks--universal-4.7.0.apk)
+
+5、[shadowsocks-arm64-v8a-4.7.0.apk
+](https://github.com/shadowsocks/shadowsocks-android/releases/download/v4.7.0/shadowsocks-arm64-v8a-4.7.0.apk)
+
+6、[shadowsocks-armeabi-v7a-4.7.0.apk
+](https://github.com/shadowsocks/shadowsocks-android/releases/download/v4.7.0/shadowsocks-armeabi-v7a-4.7.0.apk)
 
 ## 第二步，打开程序文件SHADOWSOCKS配置节点信息
 
