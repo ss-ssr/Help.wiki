@@ -8,7 +8,11 @@
 
 ## 第二步，打开程序文件SHADOWSOCKS.EXE，鼠标右键单击配置节点信息
 
+![](https://github.com/ss-ssr/help/blob/master/w1.png)
+
 下载后解压文件，打开EXE文件，右键单击左下角的飞机图标进行配置
+
+![](https://github.com/ss-ssr/help/blob/master/w2.png)
 
 目前主要有三种配置节点信息的方法，可以根据你的习惯和需要选择
 
@@ -25,6 +29,8 @@
 然后右键单击右下角的软件，点击“服务器”－“从剪切板导入URL”
 
 ### 方法二，扫二维码配置【推荐】
+
+![](https://github.com/ss-ssr/help/blob/master/w3.png)
 
 首先网页上或者是聊天窗口打开节点的二维码图片
 
