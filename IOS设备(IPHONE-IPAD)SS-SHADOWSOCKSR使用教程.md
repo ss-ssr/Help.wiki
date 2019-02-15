@@ -2,15 +2,15 @@
 
 ## 第一步，下载SHADOWROCKET或者其他如POTATSO LITE代理工具软件
 
-Shadowrocket（小火箭）在iOS国区里已经下架了，需要登录非国区ID才能下载，非常的麻烦而且有些小白也会登录iCloud的，挺危险的，所以推荐在线安装一步到位 Shadowrocket在线安装，手机苹果游览器打开：https://ios.shadowrocket.org
+你可以登陆非大陆区账号单独购买下载，以下是苹果商店链接（需非大陆苹果账号，选择任意一个下载即可）
 
-下载【shadowsocks-iphone/ipad】软件 [苹果美区账户登录商店下载安装](https://ios.shadowrocket.org/)
+1、Shadowrocket小火箭付费， [苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/shadowrocket/id932747118?mt=8)
 
-当然你也可以登陆非大陆区账号单独购买下载，以下是苹果商店链接（需非大陆苹果账号）
+2、Potatso Lite(免费)，[苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/potatso-lite/id1239860606?mt=8)
 
-1、Shadowrocket小火箭付费，推荐https://ios.shadowrocket.org  在线免费安装 [苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/shadowrocket/id932747118?mt=8)
+3、在线安装下载【shadowsocks-iphone/ipad】软件 [游览器下载安装](https://ios.shadowrocket.org/) 手机苹果游览器打开：https://ios.shadowrocket.org
 
-2、Potatso Lite(免费，带广告)[苹果美区账户登录商店下载安装](https://itunes.apple.com/us/app/potatso-lite/id1239860606?mt=8)
+Shadowrocket（小火箭）在iOS国区里已经下架了，需要登录非国区ID才能下载，非常的麻烦而且有些小白也会登录iCloud的，挺危险的，所以推荐在线安装一步到位 Shadowrocket在线安装。
 
 ## 第二步，打开程序，进行配置节点信息
 
