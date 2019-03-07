@@ -14,27 +14,30 @@
 
 ## 第二步，打开程序文件SHADOWSOCKS.EXE，鼠标右键单击配置节点信息
 
-![](https://github.com/ss-ssr/help/blob/master/w1.png)
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/w1.png"/></div>
 
 下载后解压文件，打开EXE文件，右键单击左下角的飞机图标进行配置
 
-![](https://github.com/ss-ssr/help/blob/master/w2.png)
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/w2.png"/></div>
 
 目前主要有三种配置节点信息的方法，可以根据你的习惯和需要选择
 
-1、从剪切板导入URL	每次复制SS链接，点击从剪切板导入URL即可配置服务器
+1、从剪切板导入URL【推荐】每次复制SS链接，点击从剪切板导入URL即可配置服务器
 
 2、扫二维码配置【推荐】	通过扫描屏幕上的二维码，自动配置，推荐
 
 3、手动编辑服务器配置	添加服务器，并逐一配置相关节点信息
 
-### 方法一，从剪切板导入URL
+### 方法一，从剪切板导入URL 【推荐】
 
 首先复制SS地址
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/w10.jpg"/></div>
 
 然后右键单击右下角的软件，点击“服务器”－“从剪切板导入URL”
 
-### 方法二，扫二维码配置【推荐】
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/w11.jpg"/></div>
+
+### 方法二，扫二维码配置
 
 首先网页上或者是聊天窗口打开节点的二维码图片
 
@@ -44,7 +47,7 @@
 
 最后启用系统代理即可使用
 
-![](https://github.com/ss-ssr/help/blob/master/w3.png)
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/w3.png"/></div>
 
 ### 方法三，手动编辑服务器配置
 
