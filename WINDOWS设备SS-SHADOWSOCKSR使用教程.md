@@ -55,9 +55,13 @@
 
 ## 最后
 
+若有一些网站你打不开，这个试试你可以试试全局模式。但也可能需要更新PAC文件，或者你可以编辑本地pac文件。
+
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/w12.jpg"/></div>
+
 需要更新PAC：依次操作：PAC ->从GFW List更新PAC （等待更新完毕后）->使用本地PAC->启动系统代理
 
 若提示.NET framework过低，则需要下载.NET framework软件[点击下载](https://www.microsoft.com/zh-CN/download/details.aspx?id=53344)，重新打开运行即可。
 
-完成，可打开游览器访问网站进行测试
+完成，可打开游览器访问网站google.com进行测试
 
