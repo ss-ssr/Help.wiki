@@ -10,6 +10,8 @@
 
 3、[Shadowsocks-4.1.4点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.4/Shadowsocks-4.1.4.zip)
 
+4、[Shadowsocks-4.0.10点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.0.10/Shadowsocks-4.0.10.zip)  【若高版本有问题，可试试此版本下载。】
+
 ## 第二步，打开程序文件SHADOWSOCKS.EXE，鼠标右键单击配置节点信息
 
 ![](https://github.com/ss-ssr/help/blob/master/w1.png)
