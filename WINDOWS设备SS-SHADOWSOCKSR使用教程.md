@@ -4,13 +4,15 @@
 
 点击此处下载任意一个软件压缩包，下载后解压至任意目录
 
-1、下载【shadowsocks-windows】软件 [微软点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-windows.zip)
+1、[Shadowsocks-4.0.10点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.0.10/Shadowsocks-4.0.10.zip)  【若高版本有问题，可试试此版本下载。】
 
-2、[Shadowsocks-4.1.3点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.3/Shadowsocks-4.1.3.zip)
+2、下载【shadowsocks-windows】软件 [微软点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-windows.zip)
 
-3、[Shadowsocks-4.1.4点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.4/Shadowsocks-4.1.4.zip)
+3、[Shadowsocks-4.1.3点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.3/Shadowsocks-4.1.3.zip)
 
-4、[Shadowsocks-4.0.10点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.0.10/Shadowsocks-4.0.10.zip)  【若高版本有问题，可试试此版本下载。】
+4、[Shadowsocks-4.1.4点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.4/Shadowsocks-4.1.4.zip)
+
+5、[Shadowsocks-3.2点击下载](https://github.com/shadowsocks/shadowsocks-windows/releases/download/3.2/Shadowsocks-3.2.zip)  【XP系统，请下载此版本】
 
 ## 第二步，打开程序文件SHADOWSOCKS.EXE，鼠标右键单击配置节点信息
 
