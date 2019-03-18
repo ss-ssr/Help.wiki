@@ -23,11 +23,11 @@
 
 有多种配置节点信息的方法，可以根据你的习惯和需要选择
 
-<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a1.jpg"/></div>
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a1.jpg"/>
 
-<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a2.jpg"/></div>
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a2.jpg"/>
 
-<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a3.jpg"/></div>
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/a3.jpg"/>
 
 ### 推荐，扫二维码配置
 
