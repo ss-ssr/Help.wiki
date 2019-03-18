@@ -26,7 +26,6 @@
 <div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/android1.png"/>
 </div>
 
-
 ### 推荐，扫二维码配置
 
 首先网页上打开节点的二维码图片
@@ -34,6 +33,16 @@
 然后打开软件右下角的“+”，选择“扫描屏幕上的二维码”
 
 程序自动识别二维码并导入服务器节点信息
+
+### 若在扫描二维码或者添加节点过程中出现如下提示，请在百度或者谷歌下载安装google play store
+
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/android2.png"/>
+</div>
+
+### 若下载google play store后仍然无法使用，请在手机自带的商城里下载谷歌安装器后可正常使用
+
+<div align=center><img width="auto" height="300" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/android3.png"/>
+</div>
 
 ## 最后
 
