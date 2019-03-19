@@ -1,3 +1,4 @@
+# 很简单，请耐心看完！总结：下软软件，添加节点即可，不需要任何配置！
 ## SHADOWSOCKS安装使用教程-最全的SS/ShadowsocksR使用教程
 
 【1】 [WINDOWS微软电脑设备SS/SHADOWSOCKSR使用教程](https://github.com/ss-ssr/help/wiki/WINDOWS%E8%AE%BE%E5%A4%87SS-SHADOWSOCKSR%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
