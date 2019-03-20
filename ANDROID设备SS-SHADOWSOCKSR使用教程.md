@@ -4,7 +4,7 @@
 
 点击此处手机直接下载软件安装（多个版本下载任意一个）
 
-1、下载【shadowsocks-android】软件 [安卓点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-android.apk)
+1、下载【shadowsocks-android】软件 [安卓点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-android.apk) (手机自带游览器打开)
 
 2、 [Google play 商店 for Android & Chrome OS ](https://play.google.com/store/apps/details?id=com.github.shadowsocks) (需代理访问)
 
