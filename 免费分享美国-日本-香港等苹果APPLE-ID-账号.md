@@ -16,4 +16,6 @@
 <div align=center><img width="auto" height="400" src="https://github.com/ss-ssr/help/blob/master/%E7%85%A7%E7%89%87/2ip.png"/>
 </div>
 
-若此APPSTORE ID账号被锁，都会及时的解锁，急需解锁请联系我们，也可以直接申请发邮件解锁
+### 请勿登录iCloud ！
+
+### 若此APPSTORE ID账号被锁，都会及时的解锁，急需解锁请联系我们，也可以直接申请发邮件解锁
